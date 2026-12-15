@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nathan Toh portfolio</title>
+<meta name="description" content="Portfolio of Nathan Toh, a Cybersecurity and Digital Forensics student at Temasek Polytechnic: mobile forensics, malware analysis, industrial IoT projects and CTF results.">
+<meta property="og:title" content="Nathan Toh, cybersecurity portfolio">
+<meta property="og:description" content="Portfolio of Nathan Toh, a Cybersecurity and Digital Forensics student at Temasek Polytechnic: mobile forensics, malware analysis, industrial IoT projects and CTF results.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f0f14">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="top" style="padding-inline:max(5vw,16px)">
+  <a class="brand" href="#top">Nathan Toh</a>
+  <nav aria-label="Sections">
+    <a href="#about">About</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="band" id="top">
+  <div class="hero">
+    <div>
+      <p class="who">Cybersecurity &amp; Digital Forensics, Temasek Polytechnic</p>
+      <h1>Nathan Toh</h1>
+      <p class="lead">I recover evidence from phones, pull hidden malware out of everyday files, and build and secure industrial IoT systems.</p>
+      <div class="cta">
+        <a class="btn pri" href="#work">See my work</a>
+        <a class="btn sec" href="#contact">Get in touch</a>
+      </div>
+      <ul class="idx">
+        <li><a href="#mdf"><b>Mobile forensics</b><span>A death investigation across three seized Android phones</span></a></li>
+        <li><a href="#mals"><b>Malware analysis</b><span>A trojan hidden behind a working spreadsheet</span></a></li>
+        <li><a href="#iiot"><b>Industrial IoT</b><span>DrillBit, an ESP32 drill bit wear monitor</span></a></li>
+      </ul>
+    </div>
+    <figure class="art">
+      <svg viewBox="0 0 560 470" role="img" aria-label="Evidence board linking a seized phone with Telegram messages, a spreadsheet file with a hidden executable, and an ESP32 board with an ultrasonic sensor" style="font-family:Inter,sans-serif">
+        <defs>
+          <pattern id="gr" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#20202c" stroke-width="1"/></pattern>
+          <linearGradient id="scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b1b27"/><stop offset="1" stop-color="#101018"/></linearGradient>
+          <linearGradient id="met" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e2e2ea"/><stop offset="1" stop-color="#a4a4b3"/></linearGradient>
+          <linearGradient id="pcb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a6fc4"/><stop offset="1" stop-color="#2a55a0"/></linearGradient>
+        </defs>
+        <rect width="560" height="470" rx="18" fill="#13131b"/>
+        <rect width="560" height="470" rx="18" fill="url(#gr)"/>
+
+        <g fill="none" stroke="#6c63ff" stroke-width="2" stroke-dasharray="6 6" opacity=".85">
+          <path d="M190 118 C 216 118, 214 98, 240 98"/>
+          <path d="M190 292 C 244 292, 250 366, 300 366"/>
+          <path d="M392 150 C 470 150, 505 236, 505 316"/>
+        </g>
+        <g fill="#6c63ff"><circle cx="190" cy="118" r="5"/><circle cx="240" cy="98" r="5"/><circle cx="190" cy="292" r="5"/><circle cx="300" cy="366" r="5"/><circle cx="392" cy="150" r="5"/><circle cx="505" cy="316" r="5"/></g>
+
+        <rect x="52" y="72" width="150" height="290" rx="26" fill="#000" opacity=".4"/>
+        <rect x="40" y="60" width="150" height="290" rx="26" fill="#23232f" stroke="#3b3b52" stroke-width="2"/>
+        <path d="M44 300 V86 A22 22 0 0 1 66 64 H164" fill="none" stroke="#55557a" stroke-width="2"/>
+        <rect x="95" y="69" width="40" height="5" rx="2.5" fill="#3b3b52"/>
+        <rect x="52" y="84" width="126" height="244" rx="14" fill="url(#scr)"/>
+        <text x="64" y="103" font-size="11" fill="#a7a7bc" font-weight="600">Telegram</text>
+        <rect x="62" y="114" width="84" height="24" rx="9" fill="#2c2c3e"/><rect x="70" y="123" width="58" height="5" rx="2.5" fill="#5a5a76"/>
+        <rect x="92" y="146" width="76" height="24" rx="9" fill="#6c63ff"/><rect x="100" y="155" width="54" height="5" rx="2.5" fill="#cbc7ff"/>
+        <rect x="62" y="178" width="96" height="36" rx="9" fill="#2c2c3e"/><rect x="70" y="187" width="76" height="5" rx="2.5" fill="#5a5a76"/><rect x="70" y="199" width="50" height="5" rx="2.5" fill="#5a5a76"/>
+        <rect x="84" y="226" width="84" height="24" rx="9" fill="#6c63ff"/><rect x="92" y="235" width="60" height="5" rx="2.5" fill="#cbc7ff"/>
+        <rect x="78" y="220" width="96" height="36" rx="12" fill="none" stroke="#f2b33d" stroke-width="2" stroke-dasharray="4 4"/>
+        <rect x="128" y="262" width="44" height="20" rx="10" fill="#f2b33d"/>
+        <text x="150" y="276" font-size="11" font-weight="700" fill="#14141c" text-anchor="middle" font-family="JetBrains Mono,monospace">WAL</text>
+        <rect x="62" y="298" width="106" height="20" rx="10" fill="#23232f"/>
+        <text x="115" y="388" font-size="16" font-weight="600" fill="#ececf4" text-anchor="middle">Mobile forensics</text>
+        <text x="115" y="408" font-size="13" fill="#a7a7bc" text-anchor="middle">Telegram cache4.db + WAL</text>
+
+        <path d="M250 42 H370 L402 74 V248 H250 Z" fill="#000" opacity=".4"/>
+        <path d="M240 30 H360 L392 62 V236 H240 Z" fill="#ececf4"/>
+        <path d="M360 30 V62 H392 Z" fill="#c2c2d2"/>
+        <text x="254" y="56" font-size="12" font-weight="600" fill="#1a1a24" font-family="JetBrains Mono,monospace">traveldoc3.xlsx</text>
+        <rect x="254" y="70" width="124" height="21" fill="#d8d8e4"/>
+        <g stroke="#b5b5c6" stroke-width="1" fill="none"><rect x="254" y="70" width="124" height="84"/><path d="M285 70V154M316 70V154M347 70V154M254 91H378M254 112H378M254 133H378"/></g>
+        <path d="M254 162H378" stroke="#8d8da3" stroke-width="1.5" stroke-dasharray="3 3"/>
+        <rect x="254" y="170" width="124" height="52" rx="6" fill="#6c63ff"/>
+        <text x="266" y="191" font-size="14" font-weight="700" fill="#fff" font-family="JetBrains Mono,monospace">MZ</text>
+        <text x="266" y="210" font-size="11" fill="#dcd9ff" font-family="JetBrains Mono,monospace">4D 5A 90 00 03 00</text>
+        <text x="316" y="268" font-size="16" font-weight="600" fill="#ececf4" text-anchor="middle">Malware analysis</text>
+        <text x="316" y="288" font-size="13" fill="#a7a7bc" text-anchor="middle">PE hidden at offset 50,322</text>
+
+        <rect x="310" y="330" width="150" height="92" rx="6" fill="#000" opacity=".4"/>
+        <rect x="300" y="318" width="150" height="92" rx="6" fill="#1f1f2a" stroke="#3b3b52" stroke-width="2"/>
+        <rect x="290" y="352" width="12" height="22" rx="2" fill="#9a9aaa"/>
+        <g fill="#d4b25a"><circle cx="312" cy="327" r="2.6"/><circle cx="324" cy="327" r="2.6"/><circle cx="336" cy="327" r="2.6"/><circle cx="348" cy="327" r="2.6"/><circle cx="360" cy="327" r="2.6"/><circle cx="372" cy="327" r="2.6"/><circle cx="384" cy="327" r="2.6"/><circle cx="396" cy="327" r="2.6"/><circle cx="408" cy="327" r="2.6"/><circle cx="420" cy="327" r="2.6"/><circle cx="432" cy="327" r="2.6"/><circle cx="312" cy="401" r="2.6"/><circle cx="324" cy="401" r="2.6"/><circle cx="336" cy="401" r="2.6"/><circle cx="348" cy="401" r="2.6"/><circle cx="360" cy="401" r="2.6"/><circle cx="372" cy="401" r="2.6"/><circle cx="384" cy="401" r="2.6"/><circle cx="396" cy="401" r="2.6"/><circle cx="408" cy="401" r="2.6"/><circle cx="420" cy="401" r="2.6"/><circle cx="432" cy="401" r="2.6"/></g>
+        <rect x="318" y="336" width="76" height="56" rx="3" fill="#2a2a38"/>
+        <path d="M324 344h8v-4h8v8h8v-8h8v8h8v-4h8" fill="none" stroke="#d4b25a" stroke-width="1.5"/>
+        <rect x="321" y="352" width="70" height="37" rx="2" fill="url(#met)"/>
+        <text x="356" y="375" font-size="12" font-weight="700" fill="#2a2a38" text-anchor="middle" font-family="JetBrains Mono,monospace">ESP32</text>
+        <circle cx="418" cy="350" r="4" fill="#ff5a5f"/><rect x="408" y="364" width="24" height="16" rx="2" fill="#2a2a38"/>
+        <g fill="none" stroke-width="2.5"><path d="M450 336H466" stroke="#ff5a5f"/><path d="M450 346H466" stroke="#f2b33d"/><path d="M450 356H466" stroke="#6c63ff"/><path d="M450 366H466" stroke="#a7a7bc"/></g>
+        <rect x="470" y="330" width="86" height="54" rx="4" fill="#000" opacity=".35"/>
+        <rect x="464" y="322" width="86" height="54" rx="4" fill="url(#pcb)"/>
+        <circle cx="486" cy="349" r="18" fill="url(#met)"/><circle cx="486" cy="349" r="12" fill="#2a2a36"/><circle cx="486" cy="349" r="6" fill="none" stroke="#4a4a5c" stroke-width="2"/>
+        <circle cx="528" cy="349" r="18" fill="url(#met)"/><circle cx="528" cy="349" r="12" fill="#2a2a36"/><circle cx="528" cy="349" r="6" fill="none" stroke="#4a4a5c" stroke-width="2"/>
+        <text x="420" y="444" font-size="16" font-weight="600" fill="#ececf4" text-anchor="middle">Industrial IoT</text>
+        <text x="420" y="463" font-size="13" fill="#a7a7bc" text-anchor="middle">ESP32 + HC-SR04 over Modbus TCP</text>
+      </svg>
+    </figure>
+  </div>
+</section>
+
+<section class="band about" id="about">
+  <div class="ab">
+    <div>
+      <h2>About me</h2>
+      <p class="body">I'm Nathan, a third-year Cybersecurity and Digital Forensics student who came to TP from electronics engineering at ITE.</p>
+      <p class="body">I want to keep learning how cybersecurity can protect myself and others online. ITE gave me a base in programming, cloud services, data analytics and logical thinking.</p>
+    </div>
+    <div class="edu">
+      <ol>
+        <li><b>Temasek Polytechnic</b><span>Diploma in Cybersecurity and Digital Forensics, Year 3</span></li>
+        <li><b>ITE College Central (ITECC)</b><span>Higher Nitec in Electronics Engineering, graduated March 2024</span></li>
+      </ol>
+      <p class="from">Skills from ITE: programming, cloud services, data analytics, logical thinking</p>
+    </div>
+  </div>
+</section>
+
+<section id="work" aria-label="Selected work">
+
+<article class="band case" id="mdf">
+  <div class="wrap">
+    <p class="tag">Mobile Device Forensics, coursework</p>
+    <h2>Rebuilt a death investigation from three seized Android phones</h2>
+    <p class="lede">A coursework case: a man is found dead and investigators seize three phones. My job was to work out, using only what the phones could prove, whether it was suicide or homicide, from search warrant to final report.</p>
+    <p class="shows"><b>What this shows:</b> careful evidence handling, finding details others miss, and writing findings for a legal audience.</p>
+    <div class="figs">
+      <div class="fig"><b>3</b><span>phones copied and examined</span></div>
+      <div class="fig hot"><b>4</b><span>messages recovered that a normal read of the chat database missed (SQLite WAL)</span></div>
+      <div class="fig"><b>2</b><span>phones that both held the key threatening message</span></div>
+    </div>
+    <ol class="steps">
+      <li><b>Get legal permission</b><p>Search warrant and Letter of Authorisation under Singapore's CPC</p></li>
+      <li><b>Copy the phones safely</b><p>Flattened VirtualBox snapshots with VBoxManage, imaged into Autopsy</p></li>
+      <li><b>Search the data</b><p>Telegram cache4.db, WAL checkpointing, epoch to UTC times</p></li>
+      <li><b>Connect the dots</b><p>Cross-device timeline and link chart using Locard's Exchange Principle</p></li>
+      <li><b>Write it up</b><p>Formal report and phase-by-phase forensic checklist</p></li>
+    </ol>
+    <div class="pair">
+      <div class="panel"><h3>Other findings</h3><ul><li>A password file for a hidden-message tool (steghide) pointed to concealed data</li><li>A suspicious login from a virtual phone (emulator) was flagged for follow-up</li><li>Call and text logs were empty, but traces of contact nicknames survived</li></ul></div>
+      <div class="panel"><h3>A tool I built: ADB forensics toolkit</h3><p>Finds specific files on Android phones by their digital fingerprint (hash). A seven-module Bash program for the practical exam, also ported to Windows batch.</p><ul><li>Hashes files on the device, so only hashes cross the link</li><li>Skips /proc, /sys and /dev so full scans don't hang</li><li>Searches every connected device at once</li></ul></div>
+    </div>
+    <p class="tools"><b>Tools:</b> Autopsy, ADB, Genymotion, VirtualBox, SQLite, Bash, Windows batch</p>
+  </div>
+</article>
+
+<article class="band case alt" id="mals">
+  <div class="wrap">
+    <p class="tag">Malware Analysis, coursework</p>
+    <h2>Found a trojan hidden behind a working spreadsheet</h2>
+    <p class="lede">A spreadsheet (traveldoc3.xlsx) opened normally but was secretly carrying a malicious program, a trojan. I found where it was hidden, extracted it safely and identified it.</p>
+    <p class="shows"><b>What this shows:</b> spotting threats inside everyday files, and explaining technical risk in legal terms.</p>
+    <div class="file">
+      <p class="cap">Inside the file, by byte position</p>
+      <div class="strip" role="img" aria-label="File layout: spreadsheet zip from byte 0 to 50,300, Windows executable from 50,322, second zip from 72,876 to end of file">
+        <div class="seg x">Spreadsheet</div><div class="seg pe">Hidden program</div><div class="brk"></div><div class="seg ov">Extra archive</div>
+      </div>
+      <div class="offs">
+        <div><b>0</b><span>spreadsheet starts</span></div>
+        <div><b>50,300</b><span>spreadsheet ends</span></div>
+        <div class="pe"><b>50,322</b><span>hidden Windows program (PE) starts</span></div>
+        <div><b>72,876</b><span>extra zip archive to end of file</span></div>
+      </div>
+      <p class="note">To scale up to byte 72,876; the last segment is not to scale.</p>
+    </div>
+    <div class="figs">
+      <div class="fig hot"><b>59 / 72</b><span>antivirus products flagged it as malicious (VirusTotal)</span></div>
+      <div class="fig"><b>Atraps</b><span>the trojan family it belongs to (originally g166yq4f.exe)</span></div>
+      <div class="fig"><b>93.27 KB</b><span>payload, compressed with UPX to dodge detection</span></div>
+    </div>
+    <ol class="steps">
+      <li><b>Spot something odd</b><p>binwalk on Kali showed a PE header between two zip structures</p></li>
+      <li><b>Pull it out</b><p>Carved the executable from the file's overlay</p></li>
+      <li><b>Identify it</b><p>VirusTotal match; UPX packing explained the generic detections</p></li>
+      <li><b>Report it</b><p>AV detection write-up, plus a legal section on the CMA, PDPA and Cybersecurity Act</p></li>
+    </ol>
+    <p class="tools"><b>Tools:</b> binwalk, VirusTotal, Kali Linux, File carving, UPX, steghide, stegseek</p>
+  </div>
+</article>
+
+<article class="band case" id="iiot">
+  <div class="wrap">
+    <p class="tag">Major project, industrial IoT (group)</p>
+    <h2>DrillBit: spotting drill bit wear before the bit fails</h2>
+    <p class="lede">Worn drill bits can break without warning. Our group built a system that watches a spinning bit with a distance sensor and warns staff as wear builds up, before it fails.</p>
+    <p class="shows"><b>What this shows:</b> building working hardware and software end to end, and securing it.</p>
+    <p class="cap" style="margin:22px 0 0">How the data flows</p>
+    <div class="flow" aria-label="System data flow" style="margin-top:8px">
+      <div class="node"><b>Sensor board</b><span>ESP32 + HC-SR04; a servo stands in for the drill</span></div><span class="arr" aria-hidden="true">&rarr;</span>
+      <div class="node"><b>Network link</b><span>Modbus TCP, port 502</span></div><span class="arr" aria-hidden="true">&rarr;</span>
+      <div class="node k"><b>Machine controller</b><span>OpenPLC Runtime, ladder logic and Structured Text</span></div><span class="arr" aria-hidden="true">&rarr;</span>
+      <div class="node"><b>Bridge</b><span>Node.js proxy from browser to Modbus</span></div><span class="arr" aria-hidden="true">&rarr;</span>
+      <div class="node"><b>Dashboard</b><span>web app with a MySQL database</span></div>
+    </div>
+    <div class="gauge">
+      <p>When it warns: how far the bit has drifted from its starting position</p>
+      <div class="gbar" role="img" aria-label="Normal below 0.5 cm, warning from 0.5 cm, critical from 1.5 cm"><div class="g1">Normal</div><div class="g2">Warning</div><div class="g3">Critical</div></div>
+      <div class="gscale"><span>0 cm</span><span>0.5 cm</span><span>1.5 cm</span></div>
+    </div>
+    <div class="quad">
+      <div class="panel"><h3>Live dashboard</h3><p>Fleet summary, time and FFT charts, wear gauges, stopped-drill detection</p></div>
+      <div class="panel"><h3>Remote control</h3><p>Finds devices on the network, restarts them over Modbus, resets after a bit change</p></div>
+      <div class="panel"><h3>Security</h3><p>Safe logins: session hijack protection, role-based access, auto-timeout; OTA attack research</p></div>
+      <div class="panel"><h3>Fault testing</h3><p>Simulated jams and sensor faults, each flagged by a PLC fault code (IR12)</p></div>
+    </div>
+    <p class="tools"><b>Tools:</b> ESP32, OpenPLC, Modbus TCP, Ladder logic, Node.js, JavaScript, MySQL</p>
+  </div>
+</article>
+</section>
+
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="role">
+      <p class="when"><b>Nov 2026 to present</b>Singapore</p>
+      <div>
+        <h3>Intern <span>at MEGAPOS</span></h3>
+        <ul>
+          <li>Test new versions of point-of-sale, kiosk and merchant portal software and report bugs (checking network calls in DevTools)</li>
+          <li>Move and cross-check client data such as menus, inventory and members between POS and CRM systems</li>
+          <li>Fix client system issues (PostgreSQL, IIS, Windows services), and building a merchant lookup API for a WhatsApp bot</li>
+        </ul>
+      </div>
+    </div>
+    <div class="role">
+      <p class="when"><b>Apr to Oct 2023</b>Singapore, on-site</p>
+      <div>
+        <h3>Intern <span>at Zoomtech Pte Ltd</span></h3>
+        <ul>
+          <li>Assembled control boards and barrier arms into drop-arm and swing gates</li>
+          <li>Ran functional tests on each finished unit</li>
+        </ul>
+      </div>
+    </div>
+    <div class="role">
+      <p class="when"><b>Other work</b>Part-time, Singapore</p>
+      <div>
+        <ul class="oth">
+          <li><b>Waiter, Jew Kit</b>, Sep to Oct 2024. Customer service and fast POS transactions.</li>
+          <li><b>Warehouse Associate, MCI Outsourcing</b>, Oct to Nov 2021. Picked and packed online orders with handheld scanners and an AutoStore system.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band skills" id="skills">
+  <div class="wrap">
+    <h2>Skills and tools</h2>
+    <dl class="sk">
+      <div><dt>Forensics<span>Recovering evidence from devices</span></dt><dd>Autopsy, ADB, Genymotion, VirtualBox imaging, SQLite and WAL recovery, link analysis, OSINT geolocation</dd></div>
+      <div><dt>Malware and CTF<span>Taking apart threats and solving security challenges</span></dt><dd>binwalk, VirusTotal, packer analysis, cryptography, binary exploitation, web exploitation, steghide, Kali Linux</dd></div>
+      <div><dt>Industrial IoT<span>Connecting and securing machines</span></dt><dd>OpenPLC, Modbus TCP, ESP32, ladder logic, Structured Text</dd></div>
+      <div><dt>Code<span>Writing tools and scripts</span></dt><dd>Bash, Windows batch, Python, JavaScript, Node.js, HTML and CSS, SQL</dd></div>
+      <div><dt>Process and law<span>Handling evidence properly under Singapore law</span></dt><dd>NIST forensic process, chain of custody, Locard's Exchange Principle, Criminal Procedure Code, Computer Misuse Act, PDPA, Cybersecurity Act</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band certs" id="certs">
+  <div class="wrap">
+    <h2>CTFs and certifications</h2>
+    <p class="lede">Capture the flag (CTF) contests are timed cybersecurity competitions where teams solve hacking puzzles to find hidden answers called flags.</p>
+    <div class="fc">
+      <div class="hd"><h3>CyBlitz 2026 CTF</h3><span class="host">hosted by SIT</span></div>
+      <div class="res">
+        <div><b>Top 7</b><span>Open category</span></div>
+        <div><b>10</b><span>challenges solved</span></div>
+        <div><b>Temasek</b><span>our team, finals-eligible</span></div>
+      </div>
+      <p class="t">We solved puzzles in code-breaking, software exploitation, web security, reverse engineering and digital forensics.</p>
+      <ul>
+          <li><strong>Code-breaking (crypto):</strong> keystream reuse, signing key from related nonces, Unicode share collision</li>
+          <li><strong>Exploiting software (pwn):</strong> libc leak, then a heap function-pointer overwrite to a shell</li>
+          <li><strong>Web security:</strong> service-worker cache leak; cross-tenant IDOR with header impersonation</li>
+          <li><strong>Reverse engineering:</strong> deobfuscated a Python .pyc and reversed its RC4 check</li>
+          <li><strong>Digital forensics:</strong> clock-offset correlation, pcap fragment reassembly, EXIF stego</li>
+        </ul>
+    </div>
+    <div class="cl">
+      <div class="cert">
+        <button class="thumb" type="button" data-cap="SecLeaf Q2 CTF 2026 certificate" aria-label="Enlarge SecLeaf Q2 CTF 2026 certificate"><img src="assets/certs/secleaf-q2-ctf-2026.jpg" alt="SecLeaf Q2 CTF 2026 certificate of participation awarded to Toh Nathan, team Prompt Kiddies" width="1200" height="800"><span>View</span></button>
+        <div><h3>SecLeaf Q2 CTF 2026</h3><p class="t">Participant, team Prompt Kiddies</p><p class="meta">23 to 24 May 2026 · ID <span class="mono">SLQ2-1061</span></p></div>
+      </div>
+      <div class="cert">
+        <button class="thumb" type="button" data-cap="SparkCTF 2.0 certificate" aria-label="Enlarge SparkCTF 2.0 certificate"><img src="assets/certs/sparkctf-2.jpg" alt="SparkCTF certificate of participation awarded to Toh Nathan, 19 to 20 December 2025" width="1200" height="675"><span>View</span></button>
+        <div><h3>SparkCTF 2.0</h3><p class="t">Participant</p><p class="meta">19 to 20 December 2025</p></div>
+      </div>
+    </div>
+  </div>
+  <dialog id="lb" aria-label="Certificate">
+    <div class="bar"><p id="lbcap"></p><button id="lbx" type="button">Close</button></div>
+    <img id="lbimg" alt="">
+  </dialog>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p class="lede">Happy to walk through any of these projects in more detail.</p>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/toh-nathan/"><span>LinkedIn</span><b>linkedin.com/in/toh-nathan</b></a>
+      <a href="mailto:nathantoh37@gmail.com"><span>Email</span><b>nathantoh37@gmail.com</b></a>
+    </div>
+  </div>
+</section>
+<footer>Nathan Toh, 2026</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
